@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "amount": 45.50,
+    "category": "food",
+    "description": "Groceries",
+    "date": "2026-06-02"
+  },
+  {
+    "id": 2,
+    "amount": 12.00,
+    "category": "transport",
+    "description": "Bus fare",
+    "date": "2026-06-03"
+  },
+  {
+    "id": 3,
+    "amount": 250.00,
+    "category": "housing",
+    "description": "Rent contribution",
+    "date": "2026-06-05"
+  },
+  {
+    "id": 4,
+    "amount": 18.75,
+    "category": "entertainment",
+    "description": "Movie tickets",
+    "date": "2026-06-10"
+  }
+]
